@@ -1,0 +1,8 @@
+.claude/
+.fb_profile/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.csv
+debug_search.png
